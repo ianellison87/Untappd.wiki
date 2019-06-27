@@ -37,7 +37,8 @@ column name |	data type |	details
 --- | --- | ---
 id |	integer |	not null, primary key
 name |	string |	not null
-
+ABV | float | not null
+IBU | float | not null
 brewery_id | integer | not null, indexed, foreign key
 created_at |	datetime |	not null
 updated_at |	datetime |	not null
