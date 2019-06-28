@@ -24,12 +24,15 @@
       20: {
         id: 20,
         name: "witch mothers brew",
-
         breweryId: 6,
+        IBU: 12,
+        ABV: 9.3%
       }
       21: {
         name: "standard ale",
         breweryId: 6,
+        IBU: 40,
+        ABV: 5.2%
       }
     }
     breweries: {
@@ -61,5 +64,5 @@
     login: ["Incorrect username/password combination"],
     reviewForm: ["Fill in your review bud"],
  },
-  session: { currentUserId: 4 } // why?
+  session: { currentUserId: 4 }
 }
