@@ -5,18 +5,21 @@
     1: {
       id: 1,
       body: "ale was flat and weak",
+      rating: 2.25,
       authorId: 3,
       beerId: 6,
     },
     2: {
       id: 2,
       body: "skooma was to die for",
+      rating: 4.50,
       authorId: 4,
       beerId: 12,
     }
     3: {
       id: 3,
       body: "argonians all over the place, not cool",
+      rating: .25,
       authorId: 7,
       beerId: 10,
     },
