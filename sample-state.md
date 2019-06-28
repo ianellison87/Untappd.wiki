@@ -6,24 +6,25 @@
       id: 1,
       body: "ale was flat and weak",
       authorId: 3,
-      breweryId: 6,
+      beerId: 6,
     },
     2: {
       id: 2,
       body: "skooma was to die for",
       authorId: 4,
-      breweryId: 12,
+      beerId: 12,
     }
     3: {
       id: 3,
       body: "argonians all over the place, not cool",
       authorId: 7,
-      breweryId: 10,
+      beerId: 10,
     },
     beers: {
       20: {
         id: 20,
         name: "witch mothers brew",
+
         breweryId: 6,
       }
       21: {
