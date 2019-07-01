@@ -67,5 +67,6 @@
     login: ["Incorrect username/password combination"],
     reviewForm: ["Fill in your review bud"],
  },
-  session: { currentUserId: 4 }
+  session: { currentUserId: 4 },
+  UI: { }
 }
