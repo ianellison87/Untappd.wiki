@@ -24,7 +24,15 @@ The following routes, defined in App, will render components between NavBar and 
     * `reviewIndexItem`
 * `/reviews/new`
   * `reviewsForm`
-* `/reviews/:beerId`
+* `/reviews/:user_id`
   * `reviewShow`
-* `/review/:beerId/edit`
-  * `beerForm`
+* `/review/:user_id/edit`
+  * `reviewEditForm`
+* `/beers`
+  * `beersIndex`
+* `/beers/new`
+  * `createBeerForm`
+* `/beers/:beers_id`
+  *`beerShow`
+* `/beers/:beer_id/edit`
+  * `editBeerForm`
