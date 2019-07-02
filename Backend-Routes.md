@@ -15,11 +15,11 @@
 ---
 ## Reviews
 * GET /api/reviews - returns relevant reviews (filtered by data/params)
-* GET /api/reviews/:id - returns reviews
 * POST /api/reviews - creates a reviews
 * PATCH /api/reviews/:id - edit a reviews
-* DELETE /api/reviews/:id - remove a reviews
 ---
 ## Beers
-* POST /api/chirps/reviews/beers - rates a beer
-* DELETE /api/chirps/:review_id/beers - removes a rating
+
+* GET /api/reviews
+* POST /api/reviews/beers - rates a beer
+* DELETE /api/:review_id/beers - removes a rating
