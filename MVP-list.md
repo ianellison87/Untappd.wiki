@@ -20,7 +20,7 @@ Unbarreld, is a Untappd clone that reviews and rates the Brews of Tamriel (Elder
 ---
 ## 4. Reviews / Checkins (07/09/2019, 2 days)
 * Logged in users can create reviews
-* Logged in users can edit existing reviews
+* Logged in users can edit their existing reviews
 * Logged in users can rate beers
 ---
 ## 5. Review Feed (07/10/2019, 1 day)
